@@ -61,6 +61,7 @@
 ## 📂 Projects
 ### **AI / ML**  
  - Face Emotion Detection System: https://github.com/Rimsha002/Face-Emotion-Detection
+ - Cognitive Emotional State Recognition Using EEG Sensor-based Data: https://github.com/Rimsha002/Cognitive-Emotional-State-Recognition-Using-EEG-Sensor-based-data
 
 ### **Development**  
 - Practice Portfolio: https://github.com/Rimsha002/Practice-Portfolio
