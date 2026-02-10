@@ -45,7 +45,7 @@
 - Continuously learning modern technologies, from responsive UIs to data science and machine learning.
 - Passionate about building user-friendly applications and solving real-world problems through code.
 - Experienced in collaborative team projects with problem-solving and debugging skills.
-- Currently focused on mastering the MERN stack while mainly exploring Artificial Intelligence and Machine Learning.
+- Currently, I am focusing on AI/ML, Computer Vision, and Deep Learning, with hands-on projects.
 
 ---
 ### Technical Skills
