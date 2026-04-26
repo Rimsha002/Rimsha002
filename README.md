@@ -40,12 +40,13 @@
 ---
 
 ### About Me
-- Pursuing Bachelor in Information Technology at PUCIT.
-- Former Frontend Web Development Intern at Developers Denn.
-- Continuously learning modern technologies, from responsive UIs to data science and machine learning.
+- BS Information Technology student at PUCIT with a focus on AI, ML, CV and data-driven systems.
+- Hands-on experience in video-based AI projects, including dataset preparation, annotation, and model development.
+- Experience working with large-scale video data, including preprocessing, labeling, and dataset organization.
+- Former "Frontend Web Development Intern" at Developers Denn, with experience in building responsive and user-friendly interfaces.
 - Passionate about building user-friendly applications and solving real-world problems through code.
-- Experienced in collaborative team projects with problem-solving and debugging skills.
-- Currently, I am focusing on AI/ML, Computer Vision, and Deep Learning, with hands-on projects.
+- Problem-solving, debugging, and teamwork skills gained through collaborative projects.
+- Currently focused on advancing in AI/ML, Computer Vision, Deep Learning and real-world intelligent systems.
 
 ---
 ### Technical Skills
@@ -61,6 +62,7 @@
 
 ## 📂 Projects
 ### **AI / ML**  
+ - AI-Based Exam Cheating Detection System: https://github.com/Rimsha002/Exam_Hall_Cheating_Detection_System
  - Face Emotion Detection System: https://github.com/Rimsha002/Face-Emotion-Detection
  - Cognitive Emotional State Recognition Using EEG Sensor-based Data: https://github.com/Rimsha002/Cognitive-Emotional-State-Recognition-Using-EEG-Sensor-based-data
 
